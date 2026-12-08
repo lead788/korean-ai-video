@@ -1,6 +1,6 @@
 {
   "name": "korean-ai-video",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "글과 이미지로 AI 영상을 만드는 Node.js 라이브러리(Seedance·Veo·Kling) | Generate AI videos from text prompts and images with Seedance, Veo and Kling models.",
   "keywords": [
     "korean",
